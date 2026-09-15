@@ -1,0 +1,26 @@
+{
+  "name": "agile-pain-relief-skills",
+  "owner": {
+    "name": "Mark Levison",
+    "url": "https://agilepainrelief.com"
+  },
+  "description": "Agent/Claude Skills from Agile Pain Relief. Thinking skills that hand agency back to the person, and refactoring skills that treat a code smell as a hint rather than a verdict.",
+  "plugins": [
+    {
+      "name": "thinking-skills",
+      "source": {
+        "source": "github",
+        "repo": "mlevison/agent-thinking-skills"
+      },
+      "category": "thinking"
+    },
+    {
+      "name": "refactoring-skills",
+      "source": {
+        "source": "github",
+        "repo": "mlevison/refactoring-skills"
+      },
+      "category": "code-quality"
+    }
+  ]
+}
