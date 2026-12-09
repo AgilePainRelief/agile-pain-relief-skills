@@ -5,7 +5,7 @@ The Claude Code plugin marketplace for [Agile Pain Relief](https://agilepainreli
 ## Install
 
 ```
-/plugin marketplace add mlevison/agile-pain-relief-skills
+/plugin marketplace add AgilePainRelief/agile-pain-relief-skills
 /plugin install thinking-skills@agile-pain-relief-skills
 /plugin install refactoring-skills@agile-pain-relief-skills
 ```
@@ -18,8 +18,8 @@ To see what's on offer without installing: `/plugin marketplace update agile-pai
 
 | Plugin | Repository | What it's for |
 | --- | --- | --- |
-| `thinking-skills` | [agent-thinking-skills](https://github.com/mlevison/agent-thinking-skills) | Systems Thinking, Critical Thinking, and Critical Thinking for GenAI. Question-led skills that hand agency back to the person. |
-| `refactoring-skills` | [refactoring-skills](https://github.com/mlevison/refactoring-skills) | Code smell detection that reports what it found, how sure it is, why the code might be fine, and the refactoring that would address it. |
+| `thinking-skills` | [agent-thinking-skills](https://github.com/AgilePainRelief/agent-thinking-skills) | Systems Thinking, Critical Thinking, and Critical Thinking for GenAI. Question-led skills that hand agency back to the person. |
+| `refactoring-skills` | [refactoring-skills](https://github.com/AgilePainRelief/refactoring-skills) | Code smell detection that reports what it found, how sure it is, why the code might be fine, and the refactoring that would address it. |
 
 ## Adding a Plugin
 

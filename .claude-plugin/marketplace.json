@@ -10,7 +10,7 @@
       "name": "thinking-skills",
       "source": {
         "source": "github",
-        "repo": "mlevison/agent-thinking-skills"
+        "repo": "AgilePainRelief/agent-thinking-skills"
       },
       "category": "thinking"
     },
@@ -18,7 +18,7 @@
       "name": "refactoring-skills",
       "source": {
         "source": "github",
-        "repo": "mlevison/refactoring-skills"
+        "repo": "AgilePainRelief/refactoring-skills"
       },
       "category": "code-quality"
     }
